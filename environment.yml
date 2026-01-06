@@ -1,16 +1,16 @@
 name: repro-ml
 channels:
   - conda-forge
-  - defaults
 dependencies:
   - python=3.11
-  - pandas
-  - scikit-learn
-  - scipy
+  - pip
+  - setuptools
   - numpy
+  - pandas
+  - scipy
+  - scikit-learn
   - matplotlib
-  - ruff
-  - pre-commit
-  - black
   - pytest
-prefix: /Users/rjs/anaconda3/envs/repro-ml
+  - ruff
+  - black
+  - pre-commit

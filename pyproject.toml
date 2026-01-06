@@ -1,3 +1,18 @@
+[project]
+name = "repro-ml-template"
+version = "0.0.1"
+requires-python = ">=3.11"
+
+[project.scripts]
+repro-ml-smoke = "repro_ml.smoke:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
 [tool.black]
 line-length = 88
 

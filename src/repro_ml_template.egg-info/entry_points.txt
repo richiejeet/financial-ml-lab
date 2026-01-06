@@ -1,0 +1,2 @@
+[console_scripts]
+repro-ml-smoke = repro_ml.smoke:main
