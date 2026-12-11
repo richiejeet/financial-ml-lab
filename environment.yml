@@ -1,4 +1,4 @@
-name: repro-ml
+name: financial-ml
 channels:
   - conda-forge
 dependencies:
@@ -14,3 +14,11 @@ dependencies:
   - ruff
   - black
   - pre-commit
+  - alpha_vantage
+  - statsmodels
+  - seaborn
+  - jupyter
+  - python-dotenv
+  - pyyaml
+  - pip:
+    - yfinance
